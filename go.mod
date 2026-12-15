@@ -1,3 +1,3 @@
-module github.com/nmogbuk/infrascan
+module github.com/clusterz-eu/infrascan
 
 go 1.24
