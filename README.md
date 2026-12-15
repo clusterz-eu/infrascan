@@ -73,7 +73,7 @@ build and vendor directories are skipped.
 ## Install
 
 ```
-go get github.com/nmogbuk/infrascan
+go get github.com/clusterz-eu/infrascan
 ```
 
 Go 1.24 or newer. No dependencies outside the standard library.
